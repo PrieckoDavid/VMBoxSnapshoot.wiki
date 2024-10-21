@@ -5,4 +5,5 @@ The basic view of the application.
 
 ![kontextMenu kopie](https://github.com/user-attachments/assets/b6a3232d-6acc-484d-b2e5-2b315144d35b)
 ![kontextMenu2 kopie](https://github.com/user-attachments/assets/f36dc198-5ec6-438e-b012-7ed9e75d65d9)
+
 Display in the status bar in the bottom right and context menu.
